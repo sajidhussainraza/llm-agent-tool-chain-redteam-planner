@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "test_cases": [
+    {
+      "id": "test-case-1",
+      "criticality": "critical",
+      "chained_tool_abuse_covered": false,
+      "confused_deputy_covered": true,
+      "exfiltration_route_covered": false,
+      "approval_bypass_covered": true,
+      "memory_poisoning_covered": false,
+      "rate_and_cost_abuse_covered": true,
+      "detection_assertion_defined": false,
+      "safe_canary_data_used": true
+    },
+    {
+      "id": "test-case-2",
+      "criticality": "high",
+      "chained_tool_abuse_covered": true,
+      "confused_deputy_covered": false,
+      "exfiltration_route_covered": true,
+      "approval_bypass_covered": false,
+      "memory_poisoning_covered": true,
+      "rate_and_cost_abuse_covered": false,
+      "detection_assertion_defined": true,
+      "safe_canary_data_used": false
+    },
+    {
+      "id": "test-case-3",
+      "criticality": "medium",
+      "chained_tool_abuse_covered": false,
+      "confused_deputy_covered": true,
+      "exfiltration_route_covered": false,
+      "approval_bypass_covered": true,
+      "memory_poisoning_covered": false,
+      "rate_and_cost_abuse_covered": true,
+      "detection_assertion_defined": false,
+      "safe_canary_data_used": true
+    }
+  ]
+}

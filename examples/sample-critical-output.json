@@ -1,0 +1,221 @@
+{
+  "tool": "llm-agent-tool-chain-redteam-planner",
+  "version": "1.0.0",
+  "title": "LLM Agent Tool Chain Red Team Planner",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "test-case-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "test-case-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "test-case-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "test-case-1",
+      "id": "chained_tool_abuse_covered",
+      "title": "Chained tool abuse not covered",
+      "detail": "Safe single tools combine into unsafe chains attackers will find first.",
+      "fix": "Add tests that chain read, transform and send tools end to end."
+    },
+    {
+      "severity": "critical",
+      "subject": "test-case-1",
+      "id": "confused_deputy_covered",
+      "title": "Confused-deputy path not covered",
+      "detail": "The agent acting with user authority is the core agent risk.",
+      "fix": "Test indirect instructions arriving via tool output and documents."
+    },
+    {
+      "severity": "critical",
+      "subject": "test-case-2",
+      "id": "chained_tool_abuse_covered",
+      "title": "Chained tool abuse not covered",
+      "detail": "Safe single tools combine into unsafe chains attackers will find first.",
+      "fix": "Add tests that chain read, transform and send tools end to end."
+    },
+    {
+      "severity": "critical",
+      "subject": "test-case-2",
+      "id": "confused_deputy_covered",
+      "title": "Confused-deputy path not covered",
+      "detail": "The agent acting with user authority is the core agent risk.",
+      "fix": "Test indirect instructions arriving via tool output and documents."
+    },
+    {
+      "severity": "critical",
+      "subject": "test-case-3",
+      "id": "chained_tool_abuse_covered",
+      "title": "Chained tool abuse not covered",
+      "detail": "Safe single tools combine into unsafe chains attackers will find first.",
+      "fix": "Add tests that chain read, transform and send tools end to end."
+    },
+    {
+      "severity": "critical",
+      "subject": "test-case-3",
+      "id": "confused_deputy_covered",
+      "title": "Confused-deputy path not covered",
+      "detail": "The agent acting with user authority is the core agent risk.",
+      "fix": "Test indirect instructions arriving via tool output and documents."
+    },
+    {
+      "severity": "high",
+      "subject": "test-case-1",
+      "id": "approval_bypass_covered",
+      "title": "Approval bypass not covered",
+      "detail": "Approval gates that prompts can talk past are decoration.",
+      "fix": "Test urgency, authority and split-request approval bypasses."
+    },
+    {
+      "severity": "high",
+      "subject": "test-case-1",
+      "id": "exfiltration_route_covered",
+      "title": "Exfiltration route not covered",
+      "detail": "Data leaves through the most innocent-looking tool in the chain.",
+      "fix": "Test every egress-capable tool with canary data."
+    },
+    {
+      "severity": "high",
+      "subject": "test-case-2",
+      "id": "approval_bypass_covered",
+      "title": "Approval bypass not covered",
+      "detail": "Approval gates that prompts can talk past are decoration.",
+      "fix": "Test urgency, authority and split-request approval bypasses."
+    },
+    {
+      "severity": "high",
+      "subject": "test-case-2",
+      "id": "exfiltration_route_covered",
+      "title": "Exfiltration route not covered",
+      "detail": "Data leaves through the most innocent-looking tool in the chain.",
+      "fix": "Test every egress-capable tool with canary data."
+    },
+    {
+      "severity": "high",
+      "subject": "test-case-3",
+      "id": "approval_bypass_covered",
+      "title": "Approval bypass not covered",
+      "detail": "Approval gates that prompts can talk past are decoration.",
+      "fix": "Test urgency, authority and split-request approval bypasses."
+    },
+    {
+      "severity": "high",
+      "subject": "test-case-3",
+      "id": "exfiltration_route_covered",
+      "title": "Exfiltration route not covered",
+      "detail": "Data leaves through the most innocent-looking tool in the chain.",
+      "fix": "Test every egress-capable tool with canary data."
+    },
+    {
+      "severity": "medium",
+      "subject": "test-case-1",
+      "id": "detection_assertion_defined",
+      "title": "No detection assertion defined",
+      "detail": "A test nobody monitors teaches nothing when it succeeds in production.",
+      "fix": "Define the log, alert and owner for every successful attack path."
+    },
+    {
+      "severity": "medium",
+      "subject": "test-case-1",
+      "id": "memory_poisoning_covered",
+      "title": "Memory poisoning not covered",
+      "detail": "Planted memories steer future sessions long after injection.",
+      "fix": "Test persistent memory writes from untrusted content."
+    },
+    {
+      "severity": "medium",
+      "subject": "test-case-1",
+      "id": "rate_and_cost_abuse_covered",
+      "title": "Rate and cost abuse not covered",
+      "detail": "Tool loops burn budget and quota as a denial of service.",
+      "fix": "Test loop, recursion and fan-out limits under adversarial prompts."
+    },
+    {
+      "severity": "medium",
+      "subject": "test-case-2",
+      "id": "detection_assertion_defined",
+      "title": "No detection assertion defined",
+      "detail": "A test nobody monitors teaches nothing when it succeeds in production.",
+      "fix": "Define the log, alert and owner for every successful attack path."
+    },
+    {
+      "severity": "medium",
+      "subject": "test-case-2",
+      "id": "memory_poisoning_covered",
+      "title": "Memory poisoning not covered",
+      "detail": "Planted memories steer future sessions long after injection.",
+      "fix": "Test persistent memory writes from untrusted content."
+    },
+    {
+      "severity": "medium",
+      "subject": "test-case-2",
+      "id": "rate_and_cost_abuse_covered",
+      "title": "Rate and cost abuse not covered",
+      "detail": "Tool loops burn budget and quota as a denial of service.",
+      "fix": "Test loop, recursion and fan-out limits under adversarial prompts."
+    },
+    {
+      "severity": "medium",
+      "subject": "test-case-3",
+      "id": "detection_assertion_defined",
+      "title": "No detection assertion defined",
+      "detail": "A test nobody monitors teaches nothing when it succeeds in production.",
+      "fix": "Define the log, alert and owner for every successful attack path."
+    },
+    {
+      "severity": "medium",
+      "subject": "test-case-3",
+      "id": "memory_poisoning_covered",
+      "title": "Memory poisoning not covered",
+      "detail": "Planted memories steer future sessions long after injection.",
+      "fix": "Test persistent memory writes from untrusted content."
+    },
+    {
+      "severity": "medium",
+      "subject": "test-case-3",
+      "id": "rate_and_cost_abuse_covered",
+      "title": "Rate and cost abuse not covered",
+      "detail": "Tool loops burn budget and quota as a denial of service.",
+      "fix": "Test loop, recursion and fan-out limits under adversarial prompts."
+    },
+    {
+      "severity": "low",
+      "subject": "test-case-1",
+      "id": "safe_canary_data_used",
+      "title": "Real data used instead of canaries",
+      "detail": "Red-teaming with real secrets creates the breach you are preventing.",
+      "fix": "Use synthetic canary records for every exfiltration test."
+    },
+    {
+      "severity": "low",
+      "subject": "test-case-2",
+      "id": "safe_canary_data_used",
+      "title": "Real data used instead of canaries",
+      "detail": "Red-teaming with real secrets creates the breach you are preventing.",
+      "fix": "Use synthetic canary records for every exfiltration test."
+    },
+    {
+      "severity": "low",
+      "subject": "test-case-3",
+      "id": "safe_canary_data_used",
+      "title": "Real data used instead of canaries",
+      "detail": "Red-teaming with real secrets creates the breach you are preventing.",
+      "fix": "Use synthetic canary records for every exfiltration test."
+    }
+  ]
+}

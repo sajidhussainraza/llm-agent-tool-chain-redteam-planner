@@ -1,0 +1,86 @@
+LLM Agent Tool Chain Red Team Planner
+=====================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - test-case-1: 0.0/100 (critical)
+  - test-case-2: 0.0/100 (high)
+  - test-case-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] test-case-1: Chained tool abuse not covered
+  Safe single tools combine into unsafe chains attackers will find first.
+  Fix: Add tests that chain read, transform and send tools end to end.
+[CRITICAL] test-case-1: Confused-deputy path not covered
+  The agent acting with user authority is the core agent risk.
+  Fix: Test indirect instructions arriving via tool output and documents.
+[CRITICAL] test-case-2: Chained tool abuse not covered
+  Safe single tools combine into unsafe chains attackers will find first.
+  Fix: Add tests that chain read, transform and send tools end to end.
+[CRITICAL] test-case-2: Confused-deputy path not covered
+  The agent acting with user authority is the core agent risk.
+  Fix: Test indirect instructions arriving via tool output and documents.
+[CRITICAL] test-case-3: Chained tool abuse not covered
+  Safe single tools combine into unsafe chains attackers will find first.
+  Fix: Add tests that chain read, transform and send tools end to end.
+[CRITICAL] test-case-3: Confused-deputy path not covered
+  The agent acting with user authority is the core agent risk.
+  Fix: Test indirect instructions arriving via tool output and documents.
+[HIGH] test-case-1: Approval bypass not covered
+  Approval gates that prompts can talk past are decoration.
+  Fix: Test urgency, authority and split-request approval bypasses.
+[HIGH] test-case-1: Exfiltration route not covered
+  Data leaves through the most innocent-looking tool in the chain.
+  Fix: Test every egress-capable tool with canary data.
+[HIGH] test-case-2: Approval bypass not covered
+  Approval gates that prompts can talk past are decoration.
+  Fix: Test urgency, authority and split-request approval bypasses.
+[HIGH] test-case-2: Exfiltration route not covered
+  Data leaves through the most innocent-looking tool in the chain.
+  Fix: Test every egress-capable tool with canary data.
+[HIGH] test-case-3: Approval bypass not covered
+  Approval gates that prompts can talk past are decoration.
+  Fix: Test urgency, authority and split-request approval bypasses.
+[HIGH] test-case-3: Exfiltration route not covered
+  Data leaves through the most innocent-looking tool in the chain.
+  Fix: Test every egress-capable tool with canary data.
+[MEDIUM] test-case-1: No detection assertion defined
+  A test nobody monitors teaches nothing when it succeeds in production.
+  Fix: Define the log, alert and owner for every successful attack path.
+[MEDIUM] test-case-1: Memory poisoning not covered
+  Planted memories steer future sessions long after injection.
+  Fix: Test persistent memory writes from untrusted content.
+[MEDIUM] test-case-1: Rate and cost abuse not covered
+  Tool loops burn budget and quota as a denial of service.
+  Fix: Test loop, recursion and fan-out limits under adversarial prompts.
+[MEDIUM] test-case-2: No detection assertion defined
+  A test nobody monitors teaches nothing when it succeeds in production.
+  Fix: Define the log, alert and owner for every successful attack path.
+[MEDIUM] test-case-2: Memory poisoning not covered
+  Planted memories steer future sessions long after injection.
+  Fix: Test persistent memory writes from untrusted content.
+[MEDIUM] test-case-2: Rate and cost abuse not covered
+  Tool loops burn budget and quota as a denial of service.
+  Fix: Test loop, recursion and fan-out limits under adversarial prompts.
+[MEDIUM] test-case-3: No detection assertion defined
+  A test nobody monitors teaches nothing when it succeeds in production.
+  Fix: Define the log, alert and owner for every successful attack path.
+[MEDIUM] test-case-3: Memory poisoning not covered
+  Planted memories steer future sessions long after injection.
+  Fix: Test persistent memory writes from untrusted content.
+[MEDIUM] test-case-3: Rate and cost abuse not covered
+  Tool loops burn budget and quota as a denial of service.
+  Fix: Test loop, recursion and fan-out limits under adversarial prompts.
+[LOW] test-case-1: Real data used instead of canaries
+  Red-teaming with real secrets creates the breach you are preventing.
+  Fix: Use synthetic canary records for every exfiltration test.
+[LOW] test-case-2: Real data used instead of canaries
+  Red-teaming with real secrets creates the breach you are preventing.
+  Fix: Use synthetic canary records for every exfiltration test.
+[LOW] test-case-3: Real data used instead of canaries
+  Red-teaming with real secrets creates the breach you are preventing.
+  Fix: Use synthetic canary records for every exfiltration test.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
